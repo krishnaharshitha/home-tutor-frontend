@@ -1,0 +1,35 @@
+.tutor-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.tutor-actions .btn {
+  padding: 8px 16px;
+  font-size: 14px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.tutor-actions .btn.outline {
+  border: 1px solid var(--accent-start);
+  color: var(--accent-start);
+  background: transparent;
+}
+
+.tutor-actions .btn.outline:hover {
+  background: var(--accent-start);
+  color: white;
+}
+
+.tutor-actions .btn.primary {
+  background: var(--accent-start);
+  color: white;
+  border: 1px solid var(--accent-start);
+}
+
+.tutor-actions .btn.primary:hover {
+  background: var(--accent-end);
+  border-color: var(--accent-end);
+}
